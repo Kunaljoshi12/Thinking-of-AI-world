@@ -521,28 +521,6 @@ Jenkins is an automation server that runs jobs and pipelines. A Jenkins Pipeline
 
 Automated pipeline execution makes tests run consistently after code changes or on a schedule. A reliable pipeline uses pinned dependencies, installs compatible browsers, configures environment variables, handles secrets securely, and publishes reports and traces. Distinguish product failures from infrastructure failures, and make the pipeline's exit status reflect test results accurately.
 
-## Suggested practical capstone
-
-Build a small automation framework that contains:
-
-1. UI tests for login, search, form validation, and one multi-page workflow.
-2. API tests for GET, POST, PUT/PATCH, and DELETE, including response validation and authentication where available.
-3. Page Object Model classes, fixtures, typed test data, and environment configuration.
-4. HTML reporting, trace capture on failure, and a GitHub Actions workflow.
-5. One AI-assisted test-generation example that you manually review, correct, and execute.
-
-## Interview readiness checklist
-
-- [ ] Explain Browser, BrowserContext, and Page.
-- [ ] Choose a robust locator and explain why it is stable.
-- [ ] Explain auto-waiting and why fixed sleeps are discouraged.
-- [ ] Build and explain a Page Object Model.
-- [ ] Explain fixtures, hooks, test isolation, and parallel execution.
-- [ ] Write and validate an API test without copying.
-- [ ] Explain API authentication and request chaining.
-- [ ] Debug a failing test using a trace and report.
-- [ ] Explain how your CI pipeline installs browsers and runs tests.
-- [ ] Explain where AI/MCP helps and why generated code needs human review.
 
 ## Important official references
 
