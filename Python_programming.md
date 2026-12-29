@@ -1,56 +1,3 @@
-# Thinking of AI World
-
-Welcome to my learning repository! This repository contains my notes,
-practical examples, and hands-on exercises as I learn programming,
-software development, and Artificial Intelligence (AI).
-
-## Topics
-
-### 1. Programming Fundamentals and Problem-Solving
-
-Learn programming fundamentals, logical thinking, and problem-solving
-techniques that form the foundation of software development.
-
-**Topics covered:**
-
--   Programming fundamentals
--   Variables, data types, and operators
--   Conditional statements and loops
--   Functions and data structures
--   Logical thinking and problem-solving
--   Basic algorithms and computational thinking
-
-➡️ [Explore Programming Fundamentals and
-Problem-Solving](https://github.com/Kunaljoshi12/Thinking-of-AI-world/blob/main/Programming%20Fundamentals.md)
-
-### 2. Generative AI vs AI Agents vs AI
-
-Learn the differences between Artificial Intelligence (AI), Generative
-AI, and AI Agents, including their capabilities and practical
-applications.
-
-**Topics covered:**
-
--   Artificial Intelligence (AI)
--   Generative AI
--   Large Language Models (LLMs)
--   AI Agents
--   Differences between AI models and AI agents
--   Real-world applications of AI
-
-➡️ [Explore Generative AI and AI
-Agents](https://github.com/Kunaljoshi12/Thinking-of-AI-world/tree/main/Gen%20AI%20vs%20AI%20Agent%20vs%20AI)
-
-### 3. Database Fundamentals
-
-Learn database concepts and practice SQL with examples for MySQL and
-Microsoft SQL Server.
-
-➡️ [Explore Database
-Fundamentals](https://github.com/Kunaljoshi12/Thinking-of-AI-world/blob/main/DataBase%20Fundamentals.md)
-
-------------------------------------------------------------------------
-
 # Python Developer Interview Preparation
 
 This section covers Python concurrency, asynchronous programming, type
@@ -58,14 +5,58 @@ hints, and code-quality practices. It is designed for developer
 interview preparation, with definitions, practical examples, common
 mistakes, tool commands, and interview questions.
 
-## 4. Python Concurrency and Asynchronous Programming
+## Table of Contents
+
+1.  [Python Concurrency and Asynchronous
+    Programming](#1-python-concurrency-and-asynchronous-programming) 1.1
+    [Concurrency](#11-what-is-concurrency) 1.2
+    [Threading](#12-what-is-threading) 1.3
+    [Multiprocessing](#13-what-is-multiprocessing) 1.4 [Threading vs
+    Multiprocessing](#14-threading-vs-multiprocessing) 1.5 [Asynchronous
+    Programming](#15-what-is-asynchronous-programming) 1.6 [async and
+    await](#16-async-and-await) 1.7 [asyncio
+    Module](#17-what-is-the-asyncio-module) 1.8 [Event
+    Loop](#18-what-is-an-event-loop) 1.9 [Synchronous vs Asynchronous
+    Programming](#19-synchronous-vs-asynchronous-programming) 1.10 [Race
+    Condition](#110-what-is-a-race-condition) 1.11
+    [Lock](#111-what-is-a-lock) 1.12 [Locks and Synchronization
+    Tools](#112-locks-and-synchronization-tools) 1.13
+    [Deadlock](#113-what-is-a-deadlock) 1.14 [Thread-Safe
+    Programming](#114-what-is-thread-safe-programming) 1.15
+    [GIL](#115-what-is-the-gil) 1.16 [Concurrency Interview
+    Questions](#116-concurrency-interview-questions)
+2.  [Python Type Hints and Code
+    Quality](#2-python-type-hints-and-code-quality) 2.1 [Type
+    Hints](#21-what-are-type-hints) 2.2 [typing
+    Module](#22-what-is-the-typing-module) 2.3
+    [Optional](#23-what-is-optional) 2.4 [Union](#24-what-is-union) 2.5
+    [Any and None](#25-what-are-any-and-none) 2.6 [Generic Collection
+    Type
+    Hints](#26-generic-collection-type-hints-listint-and-dictstr-int)
+    2.7 [TypedDict](#27-what-is-typeddict) 2.8
+    [Protocol](#28-what-is-protocol) 2.9 [Generic Types and
+    TypeVar](#29-what-are-generic-types-and-typevar) 2.10 [Any vs
+    Generic](#210-any-vs-generic) 2.11 [Static Type
+    Checking](#211-what-is-static-type-checking) 2.12 [PEP
+    8](#212-what-is-pep-8) 2.13
+    [Black](#213-code-formatting-using-black) 2.14
+    [Ruff](#214-linting-using-ruff) 2.15 [Clean Code
+    Principles](#215-clean-code-principles) 2.16 [Refactoring
+    Techniques](#216-refactoring-techniques) 2.17 [Code-Quality
+    Workflow](#217-practical-python-code-quality-workflow) 2.18 [Type
+    Hints and Code Quality Interview
+    Questions](#218-type-hints-and-code-quality-interview-questions)
+
+------------------------------------------------------------------------
+
+## 1. Python Concurrency and Asynchronous Programming
 
 Concurrency concepts help developers choose the right way to handle
 multiple tasks, especially when an application performs network
 requests, database operations, file handling, or CPU-intensive
 calculations.
 
-### 4.1 What is Concurrency?
+### 1.1 What is Concurrency?
 
 Concurrency means structuring a program so that multiple tasks can make
 progress during overlapping periods. Tasks may take turns rather than
@@ -81,7 +72,7 @@ literally execute at the same instant.
 Concurrency is a way of managing multiple tasks; it does not necessarily
 require multiple CPU cores.
 
-### 4.2 What is Threading?
+### 1.2 What is Threading?
 
 A thread is a unit of execution within a process. Threads in the same
 process share memory and resources.
@@ -127,7 +118,7 @@ print("All requests completed")
 **Interview point:** Threads share the same process memory. Shared
 mutable data must be protected when multiple threads can access it.
 
-### 4.3 What is Multiprocessing?
+### 1.3 What is Multiprocessing?
 
 Multiprocessing uses multiple processes. Each process has its own Python
 interpreter and memory space. It is useful for CPU-bound work that can
@@ -179,7 +170,7 @@ including Windows.
 -   Creating processes has more overhead than creating threads.
 -   Processes can execute Python code in parallel on multiple CPU cores.
 
-### 4.4 Threading vs Multiprocessing
+### 1.4 Threading vs Multiprocessing
 
   -----------------------------------------------------------------------
   Feature                 Threading               Multiprocessing
@@ -206,7 +197,7 @@ including Windows.
 multiprocessing for CPU-bound work. Measure performance; the best choice
 depends on the workload and libraries used.
 
-### 4.5 What is Asynchronous Programming?
+### 1.5 What is Asynchronous Programming?
 
 Asynchronous programming allows a task to pause while it waits for an
 operation, so other tasks can run in the meantime. It is especially
@@ -217,7 +208,7 @@ Python commonly uses `asyncio` for asynchronous programming.
 Unlike ordinary synchronous code, an asynchronous function can suspend
 at an `await` expression and let the event loop run another ready task.
 
-### 4.6 `async` and `await`
+### 1.6 `async` and `await`
 
 -   `async def` defines a coroutine function.
 -   Calling an `async def` function creates a coroutine object; it does
@@ -254,7 +245,7 @@ blocking function asynchronous. Calling `time.sleep()` inside an async
 function blocks the event-loop thread. Use `await asyncio.sleep()` for
 an asynchronous delay.
 
-### 4.7 What is the `asyncio` Module?
+### 1.7 What is the `asyncio` Module?
 
 `asyncio` is Python's standard-library framework for concurrent code
 using `async` and `await`. It is commonly used for network clients and
@@ -262,26 +253,26 @@ servers, asynchronous I/O, and coordinating many waiting tasks.
 
 Useful functions:
 
-  -----------------------------------------------------------------------
-  Function                            Purpose
-  ----------------------------------- -----------------------------------
-  `asyncio.run()`                     Runs a top-level coroutine and
-                                      manages the event loop
+  ---------------------------------------------------------------------
+  Function                           Purpose
+  ---------------------------------- ----------------------------------
+  `asyncio.run()`                    Runs a top-level coroutine and
+                                     manages the event loop
 
-  `asyncio.sleep()`                   Suspends a coroutine without
-                                      blocking the event-loop thread
+  `asyncio.sleep()`                  Suspends a coroutine without
+                                     blocking the event-loop thread
 
-  `asyncio.create_task()`             Schedules a coroutine to run as a
-                                      task
+  `asyncio.create_task()`            Schedules a coroutine to run as a
+                                     task
 
-  `asyncio.gather()`                  Runs awaitables concurrently and
-                                      collects their results
+  `asyncio.gather()`                 Runs awaitables concurrently and
+                                     collects their results
 
-  `asyncio.wait()`                    Waits for a collection of tasks or
-                                      futures
+  `asyncio.wait()`                   Waits for a collection of tasks or
+                                     futures
 
-  `asyncio.wait_for()`                Waits with a timeout
-  -----------------------------------------------------------------------
+  `asyncio.wait_for()`               Waits with a timeout
+  ---------------------------------------------------------------------
 
 Example: run several independent tasks concurrently.
 
@@ -308,7 +299,7 @@ asyncio.run(main())
 The tasks overlap while waiting. Total time is approximately the longest
 delay, plus overhead, rather than the sum of all delays.
 
-### 4.8 What is an Event Loop?
+### 1.8 What is an Event Loop?
 
 An event loop is the scheduler that manages asynchronous tasks, checks
 which tasks are ready to proceed, and resumes them when awaited
@@ -328,29 +319,29 @@ A simplified lifecycle:
 In ordinary application code, use `asyncio.run(main())` to run the
 top-level coroutine rather than manually managing the event loop.
 
-### 4.9 Synchronous vs Asynchronous Programming
+### 1.9 Synchronous vs Asynchronous Programming
 
-  -----------------------------------------------------------------------
-  Synchronous                         Asynchronous
-  ----------------------------------- -----------------------------------
-  Operations normally proceed in      A coroutine can suspend while
-  sequence                            waiting
+  ---------------------------------------------------------------------
+  Synchronous                        Asynchronous
+  ---------------------------------- ----------------------------------
+  Operations normally proceed in     A coroutine can suspend while
+  sequence                           waiting
 
-  A blocking wait holds up the        Other tasks can progress during
-  current thread                      asynchronous waits
+  A blocking wait holds up the       Other tasks can progress during
+  current thread                     asynchronous waits
 
-  Straightforward control flow        Requires understanding coroutines
-                                      and event-loop scheduling
+  Straightforward control flow       Requires understanding coroutines
+                                     and event-loop scheduling
 
-  Useful for simple sequential work   Useful for many concurrent I/O
-                                      operations
-  -----------------------------------------------------------------------
+  Useful for simple sequential work  Useful for many concurrent I/O
+                                     operations
+  ---------------------------------------------------------------------
 
 Asynchronous programming is not automatically faster. It is most useful
 when the application spends substantial time waiting for I/O and the
 libraries being used support asynchronous operations.
 
-### 4.10 What is a Race Condition?
+### 1.10 What is a Race Condition?
 
 A race condition occurs when the correctness of a result depends on the
 timing or interleaving of concurrent operations accessing shared state.
@@ -397,7 +388,7 @@ runtime.
 -   Use thread-safe communication mechanisms such as `queue.Queue`.
 -   Design work so that each thread owns separate data where practical.
 
-### 4.11 What is a Lock?
+### 1.11 What is a Lock?
 
 A lock is a synchronization primitive that controls access to a shared
 resource. A thread must acquire the lock before entering the protected
@@ -431,40 +422,41 @@ print(counter)  # 200000
 Using `with counter_lock:` ensures the lock is released even if an
 exception occurs inside the block.
 
-### 4.12 Locks and Synchronization Tools
+### 1.12 Locks and Synchronization Tools
 
 Synchronization coordinates concurrent operations and protects shared
 resources.
 
-  -----------------------------------------------------------------------
-  Tool                                Purpose
-  ----------------------------------- -----------------------------------
-  `Lock`                              Allows one thread at a time into a
-                                      critical section
+  ---------------------------------------------------------------------
+  Tool                               Purpose
+  ---------------------------------- ----------------------------------
+  `Lock`                             Allows one thread at a time into a
+                                     critical section
 
-  `RLock`                             Re-entrant lock; the owning thread
-                                      can acquire it more than once
+  `RLock`                            Re-entrant lock; the owning thread
+                                     can acquire it more than once
 
-  `Semaphore`                         Limits concurrent access to a
-                                      resource
+  `Semaphore`                        Limits concurrent access to a
+                                     resource
 
-  `Event`                             Signals that a condition or event
-                                      has occurred
+  `Event`                            Signals that a condition or event
+                                     has occurred
 
-  `Condition`                         Allows threads to wait for and
-                                      notify about a condition
+  `Condition`                        Allows threads to wait for and
+                                     notify about a condition
 
-  `Barrier`                           Makes a group of threads wait until
-                                      all reach a synchronization point
+  `Barrier`                          Makes a group of threads wait
+                                     until all reach a synchronization
+                                     point
 
-  `queue.Queue`                       Provides thread-safe communication
-                                      between threads
-  -----------------------------------------------------------------------
+  `queue.Queue`                      Provides thread-safe communication
+                                     between threads
+  ---------------------------------------------------------------------
 
 **Critical section:** The part of code that accesses shared state and
 must be protected from conflicting concurrent access.
 
-### 4.13 What is a Deadlock?
+### 1.13 What is a Deadlock?
 
 A deadlock occurs when two or more threads or processes wait
 indefinitely for resources held by one another, so none can proceed.
@@ -484,7 +476,7 @@ Example scenario:
 -   Prefer higher-level concurrency primitives when they simplify
     coordination.
 
-### 4.14 What is Thread-Safe Programming?
+### 1.14 What is Thread-Safe Programming?
 
 Thread-safe code behaves correctly when accessed by multiple threads at
 the same time.
@@ -505,7 +497,7 @@ Examples:
 multiple threads access it concurrently. It is commonly achieved through
 locks, thread-safe data structures, and reducing shared mutable state.
 
-### 4.15 What is the GIL?
+### 1.15 What is the GIL?
 
 GIL stands for **Global Interpreter Lock**.
 
@@ -537,23 +529,24 @@ These builds are not the default in most installations, and
 extension-module compatibility and workload performance must be
 considered.
 
-  -----------------------------------------------------------------------
-  Workload                            Common approach
-  ----------------------------------- -----------------------------------
-  Multiple network/API waits          `asyncio` or threading
+  ---------------------------------------------------------------------
+  Workload                           Common approach
+  ---------------------------------- ----------------------------------
+  Multiple network/API waits         `asyncio` or threading
 
-  Blocking file or database I/O       Threading, or async libraries where
-                                      available
+  Blocking file or database I/O      Threading, or async libraries
+                                     where available
 
-  Pure Python CPU-intensive work      Multiprocessing
+  Pure Python CPU-intensive work     Multiprocessing
 
-  Many concurrent network connections Often `asyncio`
+  Many concurrent network            Often `asyncio`
+  connections                        
 
-  Shared state between threads        Synchronization such as locks or
-                                      queues
-  -----------------------------------------------------------------------
+  Shared state between threads       Synchronization such as locks or
+                                     queues
+  ---------------------------------------------------------------------
 
-### 4.16 Concurrency Interview Questions
+### 1.16 Concurrency Interview Questions
 
 1.  What is concurrency?
 2.  What is the difference between concurrency and parallelism?
@@ -578,13 +571,13 @@ considered.
 
 ------------------------------------------------------------------------
 
-## 5. Python Type Hints and Code Quality
+## 2. Python Type Hints and Code Quality
 
 Type hints and code-quality practices make Python code easier to
 understand, maintain, test, and collaborate on. Static type checkers,
 linters, and formatters help detect issues before code is deployed.
 
-### 5.1 What are Type Hints?
+### 2.1 What are Type Hints?
 
 Type hints are annotations that describe the expected types of
 variables, function parameters, and return values.
@@ -622,7 +615,7 @@ types for variables, parameters, and return values. They improve
 readability and support static analysis, but they do not automatically
 enforce types at runtime.
 
-### 5.2 What is the `typing` Module?
+### 2.2 What is the `typing` Module?
 
 The standard-library `typing` module provides tools for describing more
 complex types, including `Any`, `Optional`, `Union`, `TypedDict`,
@@ -639,7 +632,7 @@ def find_user(user_id: int) -> Optional[str]:
 Modern Python also supports many built-in annotation forms directly,
 such as `list[int]` and `str | None`.
 
-### 5.3 What is `Optional`?
+### 2.3 What is `Optional`?
 
 `Optional[T]` means that a value can be either type `T` or `None`. It is
 equivalent to `T | None`.
@@ -665,7 +658,7 @@ else:
 Use `Optional` when a function may legitimately have no result, such as
 a lookup that may not find a record.
 
-### 5.4 What is `Union`?
+### 2.4 What is `Union`?
 
 `Union` means a value can be one of several specified types.
 
@@ -689,7 +682,7 @@ def normalize_order_id(order_id: int | str) -> str:
 -   `Union[int, str]` means either an integer or a string.
 -   `Any` is broader and weakens static type checking.
 
-### 5.5 What are `Any` and `None`?
+### 2.5 What are `Any` and `None`?
 
 **`Any`:**
 
@@ -724,7 +717,7 @@ Use `is None` for the standard check. A function annotated with
 **Interview distinction:** `Any` is a typing construct that relaxes
 static checking; `None` is an actual Python value representing no value.
 
-### 5.6 Generic Collection Type Hints: `list[int]` and `dict[str, int]`
+### 2.6 Generic Collection Type Hints: `list[int]` and `dict[str, int]`
 
 Python supports type annotations for collections.
 
@@ -750,7 +743,7 @@ Built-in generic syntax such as `list[int]` is supported from Python
 3.9. Type annotations do not automatically validate collection contents
 at runtime.
 
-### 5.7 What is `TypedDict`?
+### 2.7 What is `TypedDict`?
 
 The correct name is **`TypedDict`**, not `TypeDict`.
 
@@ -784,7 +777,7 @@ API or user input separately.
 dictionary by specifying its keys and value types. It helps static type
 checkers catch mistakes in structured dictionary data.
 
-### 5.8 What is `Protocol`?
+### 2.8 What is `Protocol`?
 
 A `Protocol` defines methods or properties that an object is expected to
 provide. A class can satisfy a protocol without explicitly inheriting
@@ -821,19 +814,19 @@ compatible signature.
 
 **Inheritance vs Protocol:**
 
-  -----------------------------------------------------------------------
-  Inheritance                         Protocol
-  ----------------------------------- -----------------------------------
-  Explicit parent-child relationship  Describes expected methods and
-                                      properties
+  ---------------------------------------------------------------------
+  Inheritance                        Protocol
+  ---------------------------------- ----------------------------------
+  Explicit parent-child relationship Describes expected methods and
+                                     properties
 
-  Uses nominal typing                 Supports structural typing
+  Uses nominal typing                Supports structural typing
 
-  Can reuse parent implementation     Primarily specifies an interface
+  Can reuse parent implementation    Primarily specifies an interface
 
-  Requires declared inheritance for   Compatible classes need not inherit
-  that relationship                   
-  -----------------------------------------------------------------------
+  Requires declared inheritance for  Compatible classes need not
+  that relationship                  inherit
+  ---------------------------------------------------------------------
 
 A class may explicitly inherit from a Protocol, but it is not required
 to do so.
@@ -842,7 +835,7 @@ to do so.
 function to accept different objects as long as they provide the
 required methods or properties, without requiring a shared parent class.
 
-### 5.9 What are Generic Types and `TypeVar`?
+### 2.9 What are Generic Types and `TypeVar`?
 
 Generics allow functions and classes to work with different data types
 while preserving type information.
@@ -882,7 +875,7 @@ support multiple types while preserving relationships between input and
 output types. This provides flexibility without discarding static type
 safety.
 
-### 5.10 `Any` vs `Generic`
+### 2.10 `Any` vs `Generic`
 
   -----------------------------------------------------------------------
   Feature                 `Any`                   `Generic`
@@ -906,7 +899,7 @@ safety.
 **Rule:** Prefer specific types or generics when possible. Use `Any`
 only when the type is genuinely unknown or intentionally unrestricted.
 
-### 5.11 What is Static Type Checking?
+### 2.11 What is Static Type Checking?
 
 Static type checking analyses code for type inconsistencies without
 executing the program.
@@ -947,7 +940,7 @@ pyright
 -   Static type checkers analyse type consistency.
 -   Type annotations alone do not validate external data at runtime.
 
-### 5.12 What is PEP 8?
+### 2.12 What is PEP 8?
 
 PEP stands for **Python Enhancement Proposal**. PEP 8 is the Python
 style guide. It defines conventions for writing readable and consistent
@@ -1016,7 +1009,7 @@ from my_project.login import LoginPage
 conventions such as indentation, naming, spacing, imports, and line
 length to improve consistency and readability.
 
-### 5.13 Code Formatting Using Black
+### 2.13 Code Formatting Using Black
 
 Black is an opinionated automatic Python code formatter. It standardizes
 whitespace, indentation, and line wrapping.
@@ -1058,7 +1051,7 @@ is correct.
 automatically applies a consistent style and reduces manual formatting
 work.
 
-### 5.14 Linting Using Ruff
+### 2.14 Linting Using Ruff
 
 Linting means analysing source code to identify potential mistakes and
 code-quality issues, such as unused imports, unused variables, and
@@ -1100,7 +1093,7 @@ tests after applying automatic fixes.
 code-quality issues and can automatically fix some of them. It also
 provides code formatting.
 
-### 5.15 Clean Code Principles
+### 2.15 Clean Code Principles
 
 Clean Code is code that is easy to read, understand, test, debug, and
 maintain.
@@ -1187,7 +1180,7 @@ if is_logged_in == True:
 small focused functions, DRY, single responsibility, and clear exception
 handling. They make software easier to understand, test, and maintain.
 
-### 5.16 Refactoring Techniques
+### 2.16 Refactoring Techniques
 
 Refactoring means improving the internal structure of existing code
 without changing its externally observable behaviour.
@@ -1234,33 +1227,33 @@ functions easier to test.
 
 **Common refactoring techniques:**
 
-  -----------------------------------------------------------------------
-  Technique                           Meaning
-  ----------------------------------- -----------------------------------
-  Extract Method                      Move a block of logic into a
-                                      separate function
+  ---------------------------------------------------------------------
+  Technique                          Meaning
+  ---------------------------------- ----------------------------------
+  Extract Method                     Move a block of logic into a
+                                     separate function
 
-  Rename Variable                     Replace unclear names with
-                                      meaningful names
+  Rename Variable                    Replace unclear names with
+                                     meaningful names
 
-  Remove Duplication                  Extract repeated logic into
-                                      reusable code
+  Remove Duplication                 Extract repeated logic into
+                                     reusable code
 
-  Simplify Conditional                Make complex conditional logic
-                                      easier to understand
+  Simplify Conditional               Make complex conditional logic
+                                     easier to understand
 
-  Extract Class                       Move related responsibilities into
-                                      a separate class
+  Extract Class                      Move related responsibilities into
+                                     a separate class
 
-  Replace Magic Numbers               Use named constants instead of
-                                      unexplained numeric values
-  -----------------------------------------------------------------------
+  Replace Magic Numbers              Use named constants instead of
+                                     unexplained numeric values
+  ---------------------------------------------------------------------
 
 **Interview answer:** Refactoring improves code structure, readability,
 and maintainability without changing external behaviour. Tests help
 verify that behaviour remains unchanged.
 
-### 5.17 Practical Python Code-Quality Workflow
+### 2.17 Practical Python Code-Quality Workflow
 
 A practical workflow for a Python project:
 
@@ -1292,7 +1285,7 @@ py -m mypy .
 Use project configuration so the team follows consistent rules. Avoid
 running multiple formatters with conflicting configurations.
 
-### 5.18 Type Hints and Code Quality Interview Questions
+### 2.18 Type Hints and Code Quality Interview Questions
 
 1.  What are type hints in Python?
 2.  Are type hints enforced at runtime?
