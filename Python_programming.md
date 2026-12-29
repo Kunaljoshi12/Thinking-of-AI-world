@@ -7,46 +7,43 @@ mistakes, tool commands, and interview questions.
 
 ## Table of Contents
 
-1.  [Python Concurrency and Asynchronous
-    Programming](#1-python-concurrency-and-asynchronous-programming) 1.1
-    [Concurrency](#11-what-is-concurrency) 1.2
-    [Threading](#12-what-is-threading) 1.3
-    [Multiprocessing](#13-what-is-multiprocessing) 1.4 [Threading vs
-    Multiprocessing](#14-threading-vs-multiprocessing) 1.5 [Asynchronous
-    Programming](#15-what-is-asynchronous-programming) 1.6 [async and
-    await](#16-async-and-await) 1.7 [asyncio
-    Module](#17-what-is-the-asyncio-module) 1.8 [Event
-    Loop](#18-what-is-an-event-loop) 1.9 [Synchronous vs Asynchronous
-    Programming](#19-synchronous-vs-asynchronous-programming) 1.10 [Race
-    Condition](#110-what-is-a-race-condition) 1.11
-    [Lock](#111-what-is-a-lock) 1.12 [Locks and Synchronization
-    Tools](#112-locks-and-synchronization-tools) 1.13
-    [Deadlock](#113-what-is-a-deadlock) 1.14 [Thread-Safe
-    Programming](#114-what-is-thread-safe-programming) 1.15
-    [GIL](#115-what-is-the-gil) 1.16 [Concurrency Interview
-    Questions](#116-concurrency-interview-questions)
-2.  [Python Type Hints and Code
-    Quality](#2-python-type-hints-and-code-quality) 2.1 [Type
-    Hints](#21-what-are-type-hints) 2.2 [typing
-    Module](#22-what-is-the-typing-module) 2.3
-    [Optional](#23-what-is-optional) 2.4 [Union](#24-what-is-union) 2.5
-    [Any and None](#25-what-are-any-and-none) 2.6 [Generic Collection
-    Type
-    Hints](#26-generic-collection-type-hints-listint-and-dictstr-int)
-    2.7 [TypedDict](#27-what-is-typeddict) 2.8
-    [Protocol](#28-what-is-protocol) 2.9 [Generic Types and
-    TypeVar](#29-what-are-generic-types-and-typevar) 2.10 [Any vs
-    Generic](#210-any-vs-generic) 2.11 [Static Type
-    Checking](#211-what-is-static-type-checking) 2.12 [PEP
-    8](#212-what-is-pep-8) 2.13
-    [Black](#213-code-formatting-using-black) 2.14
-    [Ruff](#214-linting-using-ruff) 2.15 [Clean Code
-    Principles](#215-clean-code-principles) 2.16 [Refactoring
-    Techniques](#216-refactoring-techniques) 2.17 [Code-Quality
-    Workflow](#217-practical-python-code-quality-workflow) 2.18 [Type
-    Hints and Code Quality Interview
-    Questions](#218-type-hints-and-code-quality-interview-questions)
+1. [Python Concurrency and Asynchronous Programming](#1-python-concurrency-and-asynchronous-programming)
+   - [1.1 What is Concurrency?](#11-what-is-concurrency)
+   - [1.2 What is Threading?](#12-what-is-threading)
+   - [1.3 What is Multiprocessing?](#13-what-is-multiprocessing)
+   - [1.4 Threading vs Multiprocessing](#14-threading-vs-multiprocessing)
+   - [1.5 What is Asynchronous Programming?](#15-what-is-asynchronous-programming)
+   - [1.6 async and await](#16-async-and-await)
+   - [1.7 What is the asyncio Module?](#17-what-is-the-asyncio-module)
+   - [1.8 What is an Event Loop?](#18-what-is-an-event-loop)
+   - [1.9 Synchronous vs Asynchronous Programming](#19-synchronous-vs-asynchronous-programming)
+   - [1.10 What is a Race Condition?](#110-what-is-a-race-condition)
+   - [1.11 What is a Lock?](#111-what-is-a-lock)
+   - [1.12 Locks and Synchronization Tools](#112-locks-and-synchronization-tools)
+   - [1.13 What is a Deadlock?](#113-what-is-a-deadlock)
+   - [1.14 What is Thread-Safe Programming?](#114-what-is-thread-safe-programming)
+   - [1.15 What is the GIL?](#115-what-is-the-gil)
+   - [1.16 Concurrency Interview Questions](#116-concurrency-interview-questions)
 
+2. [Python Type Hints and Code Quality](#2-python-type-hints-and-code-quality)
+   - [2.1 What are Type Hints?](#21-what-are-type-hints)
+   - [2.2 What is the typing Module?](#22-what-is-the-typing-module)
+   - [2.3 What is Optional?](#23-what-is-optional)
+   - [2.4 What is Union?](#24-what-is-union)
+   - [2.5 What are Any and None?](#25-what-are-any-and-none)
+   - [2.6 Generic Collection Type Hints](#26-generic-collection-type-hints-listint-and-dictstr-int)
+   - [2.7 What is TypedDict?](#27-what-is-typeddict)
+   - [2.8 What is Protocol?](#28-what-is-protocol)
+   - [2.9 Generic Types and TypeVar](#29-what-are-generic-types-and-typevar)
+   - [2.10 Any vs Generic](#210-any-vs-generic)
+   - [2.11 What is Static Type Checking?](#211-what-is-static-type-checking)
+   - [2.12 What is PEP 8?](#212-what-is-pep-8)
+   - [2.13 Code Formatting Using Black](#213-code-formatting-using-black)
+   - [2.14 Linting Using Ruff](#214-linting-using-ruff)
+   - [2.15 Clean Code Principles](#215-clean-code-principles)
+   - [2.16 Refactoring Techniques](#216-refactoring-techniques)
+   - [2.17 Practical Python Code-Quality Workflow](#217-practical-python-code-quality-workflow)
+   - [2.18 Type Hints and Code Quality Interview Questions](#218-type-hints-and-code-quality-interview-questions)
 ------------------------------------------------------------------------
 
 ## 1. Python Concurrency and Asynchronous Programming
