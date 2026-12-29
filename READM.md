@@ -51,11 +51,10 @@ Fundamentals](https://github.com/Kunaljoshi12/Thinking-of-AI-world/blob/main/Dat
 
 ### 4. Python_Programming
 
-Learn database concepts and practice SQL with examples for MySQL and
-Microsoft SQL Server.
+Learn Python Programing concepts and practice Python with examples.
 
 ➡️ [Explore Database
-Fundamentals](https://github.com/Kunaljoshi12/Thinking-of-AI-world/blob/main/DataBase%20Fundamentals.md)
+Fundamentals](https://github.com/Kunaljoshi12/Thinking-of-AI-world/blob/main/README_Python_Developer_Interview_Preparation_TOC_Corrected.md)
 
 
 ------------------------------------------------------------------------
